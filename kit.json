@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "xcom-tftd-pc-toolkit",
+  "name": "X-COM: Terror from the Deep Co-op Kit",
+  "system": "PC",
+  "edition": "USA v1.0",
+  "mode": "2-8 players command aquanauts",
+  "requirements": "X-COM: Terror from the Deep USA v1.0 ROM, PC emulator or port, Node 24.10+",
+  "players": [
+    2,
+    3,
+    4
+  ],
+  "repository": "cooptheclassics/xcom-tftd-pc-toolkit",
+  "branch": "main",
+  "version": "0.1.0",
+  "license": "0BSD",
+  "entry": "src/session.mjs"
+}
